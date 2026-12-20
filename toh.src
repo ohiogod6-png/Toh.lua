@@ -663,7 +663,7 @@ end))
 
 TOH_Window = TOH_Eazy:CreateWindow({
     Name = "Argon X",
-    SubTitle = "by AkiraDev",
+    SubTitle = "by Amahlao",
     Size = UDim2.fromOffset(580, 460),
     MinimizeKey = Enum.KeyCode.RightShift,
     ConfigId = "ToH_Hub_v1",
@@ -697,12 +697,12 @@ TOH_Tabs.Main:AddParagraph({
 })
 TOH_Tabs.Main:AddParagraph({
     Title = "Local & Security",
-    Content = "This script is 100% Open Source and runs locally on your executor. The code is open to ensure total transparency, security, and community trust.",
+    Content = "This script is 100% running and runs locally on your executor. The code is open to ensure total transparency, security, and community trust.",
 })
 TOH_Tabs.Main:AddSection({ Title = "information" })
 TOH_Tabs.Main:AddParagraph({
     Title = "Version Info",
-    Content = "Script: v" .. TOH_Version .. "\nUI Library: Eazy UI " .. tostring(TOH_UIVersion) .. "\nDeveloper: AkiraDev\nGitHub: github.com/akiradv",
+    Content = "Script: v" .. TOH_Version .. "\nUI Library: Eazy UI " .. tostring(TOH_UIVersion) .. "\nDeveloper: ohiogod6-png\nGitHub: github.com/ohiogod6-png",
 })
 TOH_Tabs.Main:AddSection({ Title = "community" })
 TOH_Tabs.Main:AddButton({
@@ -710,7 +710,7 @@ TOH_Tabs.Main:AddButton({
     Description = "Copy the invite link to join the server",
     ButtonText = "Copy Link",
     Callback = function()
-        local invite = "https://discord.gg/9VE4PXFDSg"
+        local invite = "https://discord.gg/argonhubx"
         if type(setclipboard) == "function" then
             setclipboard(invite)
             TOH_Notify("Discord", "Invite link copied to clipboard!", "Success", 3)
