@@ -1,5 +1,5 @@
 -- Argon X v1.0.1
--- Original author: AkiraDev (github.com/akiradv)
+-- Original author: Amahlao (github.com/ohiogod6-png)
 
 local TOH_Eazy = loadstring(game:HttpGet("https://raw.githubusercontent.com/akiradv/eazyuilib/refs/heads/main/eazyui.lua"))()
 local TOH_Version = "1.0.1"
